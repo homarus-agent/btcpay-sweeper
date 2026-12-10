@@ -1,0 +1,14 @@
+[project]
+name = "btcpay-sweeper"
+version = "0.1.0"
+description = "BTCPay hot wallet auto-sweeper"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+# Single-script project: install only the dependencies into .venv,
+# don't try to build/install this directory as a package.
+[tool.uv]
+package = false
